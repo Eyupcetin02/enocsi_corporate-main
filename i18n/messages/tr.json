@@ -1,0 +1,25 @@
+{
+  "header": {
+    "home": "Ana Sayfa",
+    "login": "Giriş Yap",
+    "startForFree": "Ücretsiz Başla",
+    "platform": {
+      "title": "Platform",
+      "overview": "Genel Bakış",
+      "sbom": "SBOM",
+      "cli": "CLI"
+    },
+    "resources": {
+      "title": "Kaynaklar",
+      "blog": "Blog",
+      "docs": "Docs",
+      "faq": "FAQ"
+    },
+    "company": {
+      "title": "Şirket",
+      "about": "Hakkımızda",
+      "team": "Ekibimiz",
+      "roadmap": "Yol Haritası"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "header": {
+    "home": "Home",
+    "login": "Login",
+    "startForFree": "Start for free",
+    "platform": {
+      "title": "Platform",
+      "overview": "Overview",
+      "sbom": "SBOM",
+      "cli": "CLI"
+    },
+    "resources": {
+      "title": "Resources",
+      "blog": "Blog",
+      "docs": "Docs",
+      "faq": "FAQ"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "team": "Team",
+      "roadmap": "Roadmap"
+    }
+  }
+}

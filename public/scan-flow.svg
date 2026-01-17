@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680">
+<rect x="0" y="0" width="1600" height="680" fill="none" />
+<text x="40" y="60" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="30" font-weight="700">Scan Flow</text>
+<text x="40" y="92" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="18">Dockerize → Isolated Scan (creates packages.json) → ENOCSI Analysis → Decision Gate</text>
+<circle cx="260" cy="350" r="140" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<rect x="200" y="315" rx="14" ry="14" width="120" height="70" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<text x="260" y="300" text-anchor="middle" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="18" font-weight="600">Dockerize</text>
+<text x="260" y="358" text-anchor="middle" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="13">build image</text>
+<line x1="400" y1="350" x2="560" y2="350" stroke="#B9C3CF" stroke-width="2"/><polygon points="560,350 550,345 550,355" fill="#B9C3CF"/>
+<circle cx="720" cy="350" r="160" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<rect x="610" y="305" rx="16" ry="16" width="220" height="90" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<text x="720" y="290" text-anchor="middle" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="18" font-weight="600">Isolated Scan</text>
+<text x="720" y="360" text-anchor="middle" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="18" font-weight="600">packages.json</text>
+<text x="720" y="384" text-anchor="middle" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="13">list of packages only</text>
+<line x1="880" y1="350" x2="1040" y2="350" stroke="#B9C3CF" stroke-width="2"/><polygon points="1040,350 1030,345 1030,355" fill="#B9C3CF"/>
+<rect x="1060" y="250" rx="24" ry="24" width="240" height="200" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<text x="1180" y="290" text-anchor="middle" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="18" font-weight="600">ENOCSI</text>
+<text x="1180" y="314" text-anchor="middle" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="13">analyse packages</text>
+<line x1="1300" y1="350" x2="1440" y2="350" stroke="#B9C3CF" stroke-width="2"/><polygon points="1440,350 1430,345 1430,355" fill="#B9C3CF"/>
+<rect x="1460" y="235" rx="20" ry="20" width="120" height="230" fill="none" stroke="#B9C3CF" stroke-width="2"/>
+<text x="1520" y="280" text-anchor="middle" fill="#D7E3F4" font-family="Inter, ui-sans-serif, system-ui" font-size="16" font-weight="600">Decision</text>
+<text x="1520" y="305" text-anchor="middle" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="12">customer</text>
+<text x="1520" y="328" text-anchor="middle" fill="#9FB3C8" font-family="Inter, ui-sans-serif, system-ui" font-size="12">response</text>
+</svg>
