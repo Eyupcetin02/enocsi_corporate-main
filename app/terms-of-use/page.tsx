@@ -2447,25 +2447,75 @@ export default function Page() {
                       ve Platforma erişimini derhâl askıya alma hakkına
                       sahiptir.
                     </p>
-                    <p>
-                     Kullanıcının yürürlükteki mevzuatı ihlal etmesi, işbu Sözleşmede yasaklandığı belirtilen eylemlerde bulunması, ödeme yükümlülüklerini vadesinden itibaren en az on beş (15) gün boyunca yerine getirmemesi, hesabın veya Platformun güvenliği tehlikeye sokacak şekilde kötüye kullanılması, sahte veya gerçeğe aykırı beyanlarda bulunması hâllerinde Şirket, herhangi bir bildirim süresi tanımaksızın Sözleşmeyi derhâl ve haklı nedenle feshedebilir ve Kullanıcının hesabını askıya alabilir veya kapatabilir.
-
+                    {/* <div className="bg-red-500/10 border border-red-500/20 rounded-lg p-4">
+                    <p className="font-semibold text-red-400 mb-2">
+                      Immediate Termination:
                     </p>
                     <p>
-                     Kullanıcının hesabının kesintisiz şekilde üç (3) ay boyunca pasif olması (Platforma giriş yapılmaması ve/veya herhangi bir hizmetin kullanılmaması) hâlinde Şirket, Sözleşmeyi feshedebilir ve hesabı kapatabilir. Ayrıca, Şirketin veya bağlı ortaklıklarının tabi olduğu mevzuat, yetkili makam kararları veya Şirketin iç politika ve prosedürleri uyarınca hizmet verilmesinin mümkün olmaması veya önemli ölçüde güçleşmesi hâlinde, Şirket önceden bildirimde bulunmaksızın Kullanıcının hesabını askıya alabilir veya Sözleşmeyi feshedebilir.
+                   Kullanıcının yürürlükteki mevzuatı ihlal etmesi, işbu Sözleşmede yasaklandığı belirtilen eylemlerde bulunması, ödeme yükümlülüklerini vadesinden itibaren en az on beş (15) gün boyunca yerine getirmemesi, hesabın veya Platformun güvenliği tehlikeye sokacak şekilde kötüye kullanılması, sahte veya gerçeğe aykırı beyanlarda bulunması hâllerinde Şirket, herhangi bir bildirim süresi tanımaksızın Sözleşmeyi derhâl ve haklı nedenle feshedebilir ve Kullanıcının hesabını askıya alabilir veya kapatabilir.
 
                     </p>
+                  </div> */}
                     <p>
-                      Sözleşmenin herhangi bir nedenle feshi, tarafların fesih tarihine kadar doğmuş olan hak ve yükümlülüklerini ortadan kaldırmaz. Fesih ile birlikte Kullanıcı, fesih tarihine kadar doğmuş tüm ücret, vergi, harç ve masraflardan sorumlu olup, Platformu ve hizmetleri kullanma hakkını kaybeder. Aksi açıkça belirtilmedikçe, ücretli üyeliklerin feshi hâlinde Kullanıcıya herhangi bir bedel iadesi yapılmaz.
-
+                      Kullanıcının hesabının kesintisiz şekilde üç (3) ay
+                      boyunca pasif olması (Platforma giriş yapılmaması ve/veya
+                      herhangi bir hizmetin kullanılmaması) hâlinde Şirket,
+                      Sözleşmeyi feshedebilir ve hesabı kapatabilir. Ayrıca,
+                      Şirketin veya bağlı ortaklıklarının tabi olduğu mevzuat,
+                      yetkili makam kararları veya Şirketin iç politika ve
+                      prosedürleri uyarınca hizmet verilmesinin mümkün olmaması
+                      veya önemli ölçüde güçleşmesi hâlinde, Şirket önceden
+                      bildirimde bulunmaksızın Kullanıcının hesabını askıya
+                      alabilir veya Sözleşmeyi feshedebilir.
                     </p>
                     <p>
-                     Kullanıcı, Sözleşmenin feshedildiği veya üyeliğinin sona erdiği hâllerde, yasal nedenlerle engellenmiş olmamak kaydıyla, fesih tarihinden itibaren otuz (30) gün içinde bir kereye mahsus olmak üzere hesabında yer alan Müşteri Verisine erişim ve bunları dışa aktarma (export) talebinde bulunabilir. Talep edilmesi hâlinde, Şirket tarafından belirlenecek teknik imkânlar çerçevesinde ve en fazla kırk sekiz (48) saati aşmayacak makul bir süre boyunca hesaba sınırlı erişim izni verilebilir veya veriler Kullanıcıya makul bir formatta sunulabilir.
-
+                      If the User's account remains inactive for three (3)
+                      consecutive months (no login to the Platform and/or no use
+                      of any service), the Company may terminate the Agreement
+                      and close the account. Additionally, if provision of
+                      service becomes impossible or significantly difficult due
+                      to legislation to which the Company or its affiliates are
+                      subject, competent authority decisions, or the Company's
+                      internal policies and procedures, the Company may suspend
+                      the User's account or terminate the Agreement without
+                      prior notice.
                     </p>
                     <p>
-                      Fesih sonrasında, Kullanıcının hesabına ilişkin Müşteri Verisi, Şirketin kişisel veri saklama ve imha politikası çerçevesinde ve her hâlükârda fesih tarihinden itibaren asgari otuz (30) gün süreyle sistemlerde “silme beklemede” statüsünde tutulur; bu sürenin sonunda söz konusu veriler silinir, yok edilir veya anonim hale getirilir. Yasal saklama yükümlülükleri kapsamında tutulması zorunlu olan veriler (örneğin fatura ve muhasebe kayıtları bakımından Vergi Usul Kanunu uyarınca öngörülen süreler, trafik verileri ve log kayıtları bakımından ilgili mevzuatta öngörülen süreler) bu hükmün dışındadır ve ilgili mevzuatta öngörülen süreler boyunca saklanmaya devam edebilir.
-
+                      Termination of the Agreement for any reason does not
+                      eliminate the rights and obligations of the parties that
+                      have arisen until the termination date. Upon termination,
+                      the User is responsible for all fees, taxes, duties, and
+                      expenses that have arisen until the termination date and
+                      loses the right to use the Platform and services. Unless
+                      otherwise expressly stated, no refund is made to the User
+                      in case of termination of paid memberships.
+                    </p>
+                    <p>
+                      The User may request access to and export of Customer Data
+                      in their account on a one-time basis within thirty (30)
+                      days from the termination date, in cases where the
+                      Agreement is terminated or their membership ends, provided
+                      it is not prevented for legal reasons. Upon request,
+                      limited access to the account may be granted within
+                      technical capabilities to be determined by the Company and
+                      for a reasonable period not exceeding forty-eight (48)
+                      hours, or data may be provided to the User in a reasonable
+                      format.
+                    </p>
+                    <p>
+                      After termination, Customer Data related to the User's
+                      account is kept in "pending deletion" status in systems
+                      for a minimum of thirty (30) days from the termination
+                      date within the framework of the Company's personal data
+                      retention and destruction policy; at the end of this
+                      period, such data is deleted, destroyed, or anonymized.
+                      Data that must be retained within the scope of legal
+                      retention obligations (for example, periods stipulated
+                      under the Tax Procedure Law for invoice and accounting
+                      records, periods stipulated in relevant legislation for
+                      traffic data and log records) is excluded from this
+                      provision and may continue to be retained for periods
+                      stipulated in relevant legislation.
                     </p>
                   </div>
                 </section>
